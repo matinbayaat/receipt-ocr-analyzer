@@ -49,11 +49,9 @@ An automated invoice data extraction system that transforms physical or digital 
 ## 🔧 Installation & Quick Start
 
 ```bash
-# Clone repository
 git clone https://github.com/matinbayaat/receipt-ocr-analyzer
 
-# Install dependencies
+
 pip install -r requirements.txt
 
-# Run the processor
 python invoice_processor.py
